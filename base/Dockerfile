@@ -45,8 +45,8 @@ RUN \
     && apk add --no-cache \
         libcrypto3=3.5.9-r1 \
         libssl3=3.5.9-r1 \
-        musl-utils=1.2.6-r6 \
-        musl=1.2.6-r6 \
+        musl-utils=1.2.6-r7 \
+        musl=1.2.6-r7 \
     \
     && apk add --no-cache \
         bash=5.3.9-r2 \
